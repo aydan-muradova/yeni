@@ -1,25 +1,52 @@
-import logo from './logo.svg';
-import './App.css';
-
+import { useState } from "react";
 function App() {
+const [data, setData] = useState("")
+const [error, setError] = useState("")
+
+  const takeData = (e) =>{
+   
+    const value = e.target.value;
+    const regex = /^[A-Za-z0-9]*$/;
+    if (regex.test(value)){
+      setData(value);
+
+    }
+  }
+ 
+    
+
+  const formData = (e) =>{
+    e.preventDefault()
+ 
+    if (data.length < 10){
+
+    
+    setError("Ancaq hərf və rəqəmlərdən ibarət minimum 10 simvol olmalıdır");
+    return
+  }
+setError("");
+  console.log(data);
+  setData("")}
+
+  
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <div>
+<form onSubmit={formData}>
+  <input type="text" placeholder="email" />
+  <br/>
+        <input value={data} onChange={takeData} type="text" placeholder="password" />
+
+        {error && <p style={{ color: "red" }}>{error}</p>}
+   
+      <br/>
+      <button>Show</button>
+</form>
+   </div>
+  )
 }
 
-export default App;
+export default App
+
+
+
+
