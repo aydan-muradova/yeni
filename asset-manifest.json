@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/yeni/static/css/main.62cd72a6.css",
-    "main.js": "/yeni/static/js/main.40dc8d35.js",
+    "main.css": "/yeni/static/css/main.e6c13ad2.css",
+    "main.js": "/yeni/static/js/main.0123701d.js",
     "static/js/453.a46a609d.chunk.js": "/yeni/static/js/453.a46a609d.chunk.js",
     "index.html": "/yeni/index.html",
-    "main.62cd72a6.css.map": "/yeni/static/css/main.62cd72a6.css.map",
-    "main.40dc8d35.js.map": "/yeni/static/js/main.40dc8d35.js.map",
+    "main.e6c13ad2.css.map": "/yeni/static/css/main.e6c13ad2.css.map",
+    "main.0123701d.js.map": "/yeni/static/js/main.0123701d.js.map",
     "453.a46a609d.chunk.js.map": "/yeni/static/js/453.a46a609d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.62cd72a6.css",
-    "static/js/main.40dc8d35.js"
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.0123701d.js"
   ]
 }
